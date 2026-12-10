@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Priyanka Gym Logo">
+  <defs>
+    <linearGradient id="pg-ember" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B35" />
+      <stop offset="55%" stop-color="#FF3D00" />
+      <stop offset="100%" stop-color="#FFB300" />
+    </linearGradient>
+    <linearGradient id="pg-steel" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#252B36" />
+      <stop offset="100%" stop-color="#0E1117" />
+    </linearGradient>
+  </defs>
+  <!-- Hexagonal athletic shield -->
+  <path d="M60 6L108 32V88L60 114L12 88V32L60 6Z" fill="url(#pg-steel)" stroke="url(#pg-ember)" stroke-width="4" stroke-linejoin="round" />
+  <!-- Inner subtle hex frame -->
+  <path d="M60 14L101 36.5V83.5L60 106L19 83.5V36.5L60 14Z" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5" />
+  <!-- Barbell crossbar behind monogram -->
+  <rect x="22" y="57" width="76" height="6" rx="3" fill="url(#pg-ember)" opacity="0.28" />
+  <rect x="17" y="47" width="6" height="26" rx="2" fill="url(#pg-ember)" />
+  <rect x="24" y="51" width="4" height="18" rx="1.5" fill="#FF9E6D" />
+  <rect x="97" y="47" width="6" height="26" rx="2" fill="url(#pg-ember)" />
+  <rect x="92" y="51" width="4" height="18" rx="1.5" fill="#FF9E6D" />
+  <!-- Bold geometric 'P' + kinetic wing -->
+  <path d="M41 33H66C79 33 87 40.5 87 52C87 63.5 79 71 66 71H53V89H41V33ZM53 44V60H64.5C71.2 60 75 56.8 75 52C75 47.2 71.2 44 64.5 44H53Z" fill="#FFFFFF" />
+  <!-- Accent power slash -->
+  <path d="M63 71L78 89H91L74 68.5C71 70 67.2 71 63 71Z" fill="url(#pg-ember)" />
+</svg>

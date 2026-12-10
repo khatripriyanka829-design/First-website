@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priyanka Gym — Forge Your Strongest Self</title>
+  <meta
+    name="description"
+    content="Priyanka Gym is a premier strength, conditioning, and personal training studio. Claim your free 7-day trial pass today."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Priyanka Gym Home">
+        <svg class="brand-logo" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="nav-ember" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FF6B35" />
+              <stop offset="55%" stop-color="#FF3D00" />
+              <stop offset="100%" stop-color="#FFB300" />
+            </linearGradient>
+            <linearGradient id="nav-steel" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#252B36" />
+              <stop offset="100%" stop-color="#0E1117" />
+            </linearGradient>
+          </defs>
+          <path d="M60 6L108 32V88L60 114L12 88V32L60 6Z" fill="url(#nav-steel)" stroke="url(#nav-ember)" stroke-width="4.5" stroke-linejoin="round" />
+          <path d="M60 14L101 36.5V83.5L60 106L19 83.5V36.5L60 14Z" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5" />
+          <rect x="22" y="57" width="76" height="6" rx="3" fill="url(#nav-ember)" opacity="0.32" />
+          <rect x="17" y="47" width="6" height="26" rx="2" fill="url(#nav-ember)" />
+          <rect x="24" y="51" width="4" height="18" rx="1.5" fill="#FF9E6D" />
+          <rect x="97" y="47" width="6" height="26" rx="2" fill="url(#nav-ember)" />
+          <rect x="92" y="51" width="4" height="18" rx="1.5" fill="#FF9E6D" />
+          <path d="M41 33H66C79 33 87 40.5 87 52C87 63.5 79 71 66 71H53V89H41V33ZM53 44V60H64.5C71.2 60 75 56.8 75 52C75 47.2 71.2 44 64.5 44H53Z" fill="#FFFFFF" />
+          <path d="M63 71L78 89H91L74 68.5C71 70 67.2 71 63 71Z" fill="url(#nav-ember)" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">PRIYANKA</span>
+          <span class="brand-sub">GYM &amp; PERFORMANCE</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#programs">Programs</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#membership">Memberships</a>
+        <a href="#coaches">Coaches</a>
+        <a href="#calculator">Fitness Tool</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-open-modal="7-Day Free Trial">
+          Free 7-Day Pass
+        </button>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#programs">Programs</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#membership">Memberships</a>
+      <a href="#coaches">Coaches</a>
+      <a href="#calculator">Fitness Tool</a>
+      <a href="#contact">Contact</a>
+      <button type="button" class="btn btn-primary" data-open-modal="7-Day Free Trial">
+        Claim Free 7-Day Pass
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <img
+          src="assets/hero-gym.jpg"
+          alt="Priyanka Gym dark athletic training floor with Olympic racks and warm ember lighting"
+          class="hero-bg"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          <span>STRENGTH • CONDITIONING • PERSONAL COACHING</span>
+        </div>
+        <h1 class="hero-title">
+          FORGE YOUR <span class="text-gradient">STRONGEST</span> SELF
+        </h1>
+        <p class="hero-subtitle">
+          Welcome to <strong>Priyanka Gym</strong>—where competition-grade iron,
+          high-energy metabolic studios, and dedicated coaches turn daily discipline into lasting power.
+        </p>
+
+        <div class="hero-cta">
+          <button type="button" class="btn btn-primary btn-lg" data-open-modal="7-Day Free Trial">
+            Start Your 7-Day Free Trial
+          </button>
+          <a href="#programs" class="btn btn-outline btn-lg">Explore Training Zones</a>
+        </div>
+
+        <div class="hero-stats" aria-label="Gym highlights">
+          <div class="stat-item">
+            <span class="stat-value">12,000+</span>
+            <span class="stat-label">Sq. Ft. Training Floor</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">45+</span>
+            <span class="stat-label">Weekly Coach-Led Classes</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">5AM – 11PM</span>
+            <span class="stat-label">Open Every Day</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Certified Coaching Staff</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand & Training Zones Section -->
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">TRAINING ZONES &amp; PROGRAMS</span>
+          <h2>BUILT FOR EVERY GOAL, ENGINEERED FOR RESULTS</h2>
+          <p>
+            From raw barbell strength to heart-pounding conditioning circuits, every zone inside Priyanka Gym is designed to keep you progressing safely and consistently.
+          </p>
+        </div>
+
+        <div class="zones-showcase">
+          <article class="zone-feature reveal">
+            <div class="zone-image-wrap">
+              <img
+                src="assets/strength-zone.jpg"
+                alt="Priyanka Gym strength zone with matte black kettlebells, dumbbells, and turf track"
+                loading="lazy"
+              />
+              <span class="zone-tag">ZONE 01 • IRON &amp; TURF</span>
+            </div>
+            <div class="zone-body">
+              <h3>Strength &amp; Hypertrophy Floor</h3>
+              <p>
+                Calibrated Olympic barbells, 8 competition power racks, custom dumbbell runs up to 60 kg, and a 30-meter sled turf lane for explosive power.
+              </p>
+              <ul class="check-list">
+                <li>Powerlifting &amp; Olympic lifting platforms</li>
+                <li>Biomechanically tuned plate-loaded machines</li>
+                <li>Dedicated deadlift &amp; functional turf lane</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="zone-feature reveal">
+            <div class="zone-image-wrap">
+              <img
+                src="assets/cardio-studio.jpg"
+                alt="Priyanka Gym metabolic conditioning and HIIT studio with rowers and assault bikes"
+                loading="lazy"
+              />
+              <span class="zone-tag">ZONE 02 • METABOLIC STUDIO</span>
+            </div>
+            <div class="zone-body">
+              <h3>HIIT &amp; Athletic Conditioning</h3>
+              <p>
+                Coach-led interval sessions powered by Concept2 rowers, assault air bikes, ski ergs, and heart-rate tracked group energy.
+              </p>
+              <ul class="check-list">
+                <li>45-minute fat-torching metabolic circuits</li>
+                <li>Small-group accountability with live form checks</li>
+                <li>Beginner-friendly scaling on every movement</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="programs-grid">
+          <div class="program-card reveal">
+            <div class="program-icon" aria-hidden="true">⚡</div>
+            <h3>Strength Foundations</h3>
+            <p>Master squat, bench, deadlift, and overhead press mechanics with progressive weekly overload blocks.</p>
+            <span class="program-meta">Mon / Wed / Fri • All Levels</span>
+          </div>
+          <div class="program-card reveal">
+            <div class="program-icon" aria-hidden="true">🔥</div>
+            <h3>Ignite HIIT Burn</h3>
+            <p>High-tempo kettlebell, sled, and ergometer intervals built to maximize endurance and metabolic output.</p>
+            <span class="program-meta">Daily Sessions • 45 Mins</span>
+          </div>
+          <div class="program-card reveal">
+            <div class="program-icon" aria-hidden="true">🎯</div>
+            <h3>1-on-1 Personal Coaching</h3>
+            <p>Custom training splits, form diagnostics, nutrition targets, and weekly check-ins tailored to your schedule.</p>
+            <span class="program-meta">Flexible Scheduling • Custom Plan</span>
+          </div>
+          <div class="program-card reveal">
+            <div class="program-icon" aria-hidden="true">🧘</div>
+            <h3>Mobility &amp; Core Flow</h3>
+            <p>Restore joint range of motion, strengthen deep core stabilizers, and accelerate recovery between heavy days.</p>
+            <span class="program-meta">Tue / Thu / Sat • Recovery</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Class Schedule -->
+    <section class="section section-alt" id="schedule">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">WEEKLY TIMETABLE</span>
+          <h2>LOCK IN YOUR NEXT SESSION</h2>
+          <p>Filter by day or training style and reserve your spot in seconds.</p>
+        </div>
+
+        <div class="schedule-controls">
+          <div class="filter-group" role="tablist" aria-label="Filter schedule by day">
+            <button type="button" class="filter-pill active" data-day="all">All Days</button>
+            <button type="button" class="filter-pill" data-day="Mon">Mon</button>
+            <button type="button" class="filter-pill" data-day="Tue">Tue</button>
+            <button type="button" class="filter-pill" data-day="Wed">Wed</button>
+            <button type="button" class="filter-pill" data-day="Thu">Thu</button>
+            <button type="button" class="filter-pill" data-day="Fri">Fri</button>
+            <button type="button" class="filter-pill" data-day="Sat">Sat</button>
+          </div>
+
+          <div class="filter-group" aria-label="Filter schedule by category">
+            <button type="button" class="cat-pill active" data-cat="all">All Styles</button>
+            <button type="button" class="cat-pill" data-cat="Strength">Strength</button>
+            <button type="button" class="cat-pill" data-cat="HIIT">HIIT</button>
+            <button type="button" class="cat-pill" data-cat="Mobility">Mobility</button>
+          </div>
+        </div>
+
+        <div class="schedule-grid" id="scheduleGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Membership Plans -->
+    <section class="section" id="membership">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">TRANSPARENT MEMBERSHIPS</span>
+          <h2>INVEST IN YOUR DAILY EDGE</h2>
+          <p>Zero hidden fees. Cancel or upgrade anytime with full access to our locker rooms and recovery lounge.</p>
+        </div>
+
+        <div class="pricing-toolbar">
+          <div class="billing-toggle" role="group" aria-label="Billing frequency">
+            <button type="button" class="billing-btn active" data-billing="monthly">Monthly</button>
+            <button type="button" class="billing-btn" data-billing="annual">
+              Annual <span class="save-badge">Save 20%</span>
+            </button>
+          </div>
+
+          <div class="currency-toggle" role="group" aria-label="Currency selector">
+            <button type="button" class="currency-btn active" data-currency="USD">USD ($)</button>
+            <button type="button" class="currency-btn" data-currency="INR">INR (₹)</button>
+            <button type="button" class="currency-btn" data-currency="NPR">NPR (Rs.)</button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card reveal">
+            <div class="plan-header">
+              <h3>Essential Iron</h3>
+              <p>Full open-gym access for independent lifters.</p>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount" data-plan="essential">$39</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="check-list">
+              <li>Unlimited open-floor access (5 AM – 11 PM)</li>
+              <li>Strength &amp; cardio equipment zones</li>
+              <li>Locker room, showers &amp; digital check-in</li>
+              <li>1 complimentary onboarding assessment</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-outline btn-block"
+              data-open-modal="Essential Iron Plan"
+            >
+              Choose Essential
+            </button>
+          </article>
+
+          <article class="pricing-card pricing-featured reveal">
+            <span class="popular-badge">MOST POPULAR</span>
+            <div class="plan-header">
+              <h3>Pro Performance</h3>
+              <p>Open gym plus unlimited coach-led group classes.</p>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount" data-plan="pro">$69</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="check-list">
+              <li>Everything in Essential Iron</li>
+              <li>Unlimited HIIT, Strength &amp; Mobility classes</li>
+              <li>Monthly InBody composition &amp; progress scan</li>
+              <li>2 guest passes every month for friends</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-primary btn-block"
+              data-open-modal="Pro Performance Plan"
+            >
+              Join Pro Performance
+            </button>
+          </article>
+
+          <article class="pricing-card reveal">
+            <div class="plan-header">
+              <h3>Apex Coaching</h3>
+              <p>Dedicated 1-on-1 coaching and bespoke nutrition.</p>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount" data-plan="apex">$129</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="check-list">
+              <li>Everything in Pro Performance</li>
+              <li>4 private 1-on-1 coaching sessions / month</li>
+              <li>Custom macro &amp; meal strategy blueprint</li>
+              <li>Priority class booking &amp; private locker</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-outline btn-block"
+              data-open-modal="Apex Coaching Plan"
+            >
+              Start Apex Coaching
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coaches Section -->
+    <section class="section section-alt" id="coaches">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">MEET THE TEAM</span>
+          <h2>COACHES WHO LEAD FROM THE FRONT</h2>
+          <p>Experienced strength specialists and conditioning coaches dedicated to your technique, safety, and long-term progress.</p>
+        </div>
+
+        <div class="coaches-grid">
+          <article class="coach-card reveal">
+            <div class="coach-avatar" aria-hidden="true">PS</div>
+            <div class="coach-info">
+              <span class="coach-role">FOUNDER &amp; HEAD COACH</span>
+              <h3>Priyanka Sharma</h3>
+              <p>
+                Certified Strength &amp; Conditioning Specialist with 9+ years coaching barbell fundamentals, women's strength empowerment, and athletic physique transformations.
+              </p>
+              <div class="coach-tags">
+                <span>Powerlifting</span>
+                <span>Body Recomp</span>
+                <span>CSCS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="coach-card reveal">
+            <div class="coach-avatar" aria-hidden="true">AV</div>
+            <div class="coach-info">
+              <span class="coach-role">CONDITIONING DIRECTOR</span>
+              <h3>Aarav Verma</h3>
+              <p>
+                Former track sprinter who turns metabolic intervals into high-energy, scalable sessions focused on speed, stamina, and sustainable fat loss.
+              </p>
+              <div class="coach-tags">
+                <span>HIIT</span>
+                <span>Athletic Speed</span>
+                <span>Endurance</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="coach-card reveal">
+            <div class="coach-avatar" aria-hidden="true">MG</div>
+            <div class="coach-info">
+              <span class="coach-role">MOBILITY &amp; RECOVERY COACH</span>
+              <h3>Maya Gurung</h3>
+              <p>
+                Movement specialist focused on shoulder/hip longevity, core stability, and injury-resilient lifting mechanics for beginners and veterans alike.
+              </p>
+              <div class="coach-tags">
+                <span>Mobility</span>
+                <span>Core Stability</span>
+                <span>Kettlebells</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Fitness & Calorie Calculator -->
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="calculator-shell reveal">
+          <div class="calc-intro">
+            <span class="eyebrow">INTERACTIVE FITNESS TOOL</span>
+            <h2>CALCULATE YOUR DAILY TARGETS</h2>
+            <p>
+              Get an instant estimate of your BMI, daily calorie budget, and recommended protein intake—plus the Priyanka Gym track that matches your goal.
+            </p>
+            <div class="brand-crest-preview">
+              <img src="assets/logo.svg" alt="Priyanka Gym Official Crest Logo" class="crest-img" />
+              <div>
+                <strong>Priyanka Gym Blueprint</strong>
+                <span>Personalized strength &amp; nutrition starting point</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="calc-form" id="fitnessCalcForm">
+            <div class="form-row">
+              <label>
+                <span>Height (cm)</span>
+                <input type="number" id="calcHeight" min="120" max="230" value="170" required />
+              </label>
+              <label>
+                <span>Weight (kg)</span>
+                <input type="number" id="calcWeight" min="35" max="220" value="70" required />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                <span>Age</span>
+                <input type="number" id="calcAge" min="14" max="85" value="26" required />
+              </label>
+              <label>
+                <span>Training Days / Week</span>
+                <select id="calcActivity">
+                  <option value="1.35">1–2 days (Light)</option>
+                  <option value="1.55" selected>3–4 days (Moderate)</option>
+                  <option value="1.725">5–6 days (High)</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label class="full-span">
+                <span>Primary Goal</span>
+                <select id="calcGoal">
+                  <option value="cut">Lean Fat Loss (-400 kcal)</option>
+                  <option value="maintain">Athletic Maintenance</option>
+                  <option value="bulk">Lean Muscle Gain (+300 kcal)</option>
+                </select>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Calculate My Targets</button>
+
+            <div class="calc-results" id="calcResults" aria-live="polite">
+              <div class="result-box">
+                <span class="result-label">BMI</span>
+                <strong id="resBmi">24.2</strong>
+                <small id="resBmiCat">Healthy Weight</small>
+              </div>
+              <div class="result-box">
+                <span class="result-label">Daily Calories</span>
+                <strong id="resCalories">2,140</strong>
+                <small>kcal / day</small>
+              </div>
+              <div class="result-box">
+                <span class="result-label">Protein Target</span>
+                <strong id="resProtein">140g</strong>
+                <small id="resTrack">Recommended: Strength + HIIT</small>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Free Trial Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="eyebrow">VISIT PRIYANKA GYM</span>
+          <h2>READY FOR DAY ONE?</h2>
+          <p>
+            Drop by for a guided tour, test out the lifting floor, and meet our coaches. Fill out the form to lock in your free 7-day guest pass.
+          </p>
+
+          <div class="info-cards">
+            <div class="info-card">
+              <strong>Opening Hours</strong>
+              <span>Mon – Sat: 5:00 AM – 11:00 PM</span>
+              <span>Sunday: 6:30 AM – 9:00 PM</span>
+            </div>
+            <div class="info-card">
+              <strong>Location &amp; Desk</strong>
+              <span>42 Horizon Avenue, Fitness District</span>
+              <span>hello@priyankagym.com • +977 980-000-2026</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="trialForm">
+          <h3>Book Your Free 7-Day Pass</h3>
+          <label>
+            <span>Full Name</span>
+            <input type="text" id="trialName" placeholder="e.g. Rohan Thapa" required />
+          </label>
+          <label>
+            <span>Email or Phone</span>
+            <input type="text" id="trialContact" placeholder="you@example.com or +977..." required />
+          </label>
+          <label>
+            <span>What are you most excited to train?</span>
+            <select id="trialFocus">
+              <option value="Strength & Muscle">Strength &amp; Muscle Building</option>
+              <option value="Fat Loss & HIIT">Fat Loss &amp; HIIT Conditioning</option>
+              <option value="Personal Coaching">1-on-1 Personal Coaching</option>
+              <option value="General Fitness">General Fitness &amp; Mobility</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-primary btn-block">Claim My Free Pass</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="Priyanka Gym Logo" class="footer-logo" />
+        <div>
+          <strong>PRIYANKA GYM</strong>
+          <p>Strength, conditioning, and community built for every rep.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#programs">Programs</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#membership">Memberships</a>
+        <a href="#coaches">Coaches</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="currentYear">2026</span> Priyanka Gym. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Booking / Trial Modal -->
+  <div class="modal-backdrop" id="bookingModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModal" aria-label="Close modal">&times;</button>
+      <span class="eyebrow">INSTANT RESERVATION</span>
+      <h3 id="modalTitle">Claim Your Pass</h3>
+      <p id="modalSubtitle" class="modal-subtitle">Reserve your spot at Priyanka Gym—our front desk will confirm shortly.</p>
+
+      <form id="modalForm">
+        <input type="hidden" id="modalSelection" value="7-Day Free Trial" />
+        <label>
+          <span>Full Name</span>
+          <input type="text" id="modalName" placeholder="Your name" required />
+        </label>
+        <label>
+          <span>Phone or Email</span>
+          <input type="text" id="modalContact" placeholder="Phone number or email" required />
+        </label>
+        <label>
+          <span>Preferred Visit Time</span>
+          <select id="modalTime">
+            <option value="Morning (6 AM - 10 AM)">Morning (6:00 AM – 10:00 AM)</option>
+            <option value="Midday (11 AM - 3 PM)">Midday (11:00 AM – 3:00 PM)</option>
+            <option value="Evening (5 PM - 9 PM)">Evening (5:00 PM – 9:00 PM)</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
